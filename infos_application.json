@@ -1,0 +1,11 @@
+{
+  "modele": "pipeline complet sélectionné par recall (voir notebook)",
+  "colonnes": ["Age", "Sex", "ChestPainType", "RestingBP", "Cholesterol", "FastingBS", "RestingECG", "MaxHR", "ExerciseAngina", "Oldpeak", "ST_Slope"],
+  "categories": {
+    "Sex": ["F", "M"],
+    "ChestPainType": ["ASY", "ATA", "NAP", "TA"],
+    "RestingECG": ["LVH", "Normal", "ST"],
+    "ExerciseAngina": ["N", "Y"],
+    "ST_Slope": ["Down", "Flat", "Up"]
+  }
+}

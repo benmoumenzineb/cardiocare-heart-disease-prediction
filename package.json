@@ -1,0 +1,9 @@
+{
+  "name": "cardio-assist",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "dev": "node scripts/dev.mjs", "dev:web": "vite --host localhost --port 5174 --strictPort", "build": "vite build", "preview": "vite preview" },
+  "dependencies": { "@vitejs/plugin-react": "latest", "vite": "latest", "typescript": "latest", "react": "latest", "react-dom": "latest", "lucide-react": "latest" },
+  "devDependencies": {}
+}
